@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+    font-size: 2em;
+}
+#mybtn{
+    padding:20px;
+    color:rgb(20, 16, 10);
+    background-color: rgb(192, 192, 244);
+    cursor: pointer;
+    font-size: larger;
+    font-weight: bold;
+}
+
+#mybtn:hover{
+    background-color: rgb(209, 112, 154);
+}
